@@ -62,6 +62,15 @@ python -m esptool --port COM7 --baud 921600 write-flash 0x20000 build/xiaozhi.bi
 - WiFi SSID/密码保存在板子 NVS，不在源码里。
 - 对外提交代码时，Git 身份邮箱请使用 GitHub 提供的 `noreply` 地址，不要填私人邮箱。
 
+## 支持作者
+
+如果这个项目帮到了你，欢迎请作者喝杯咖啡 ☕（自愿打赏，扫码即可）：
+
+<div align="center">
+  <img src="assets/donate/wechat.jpg" width="260" alt="微信支付收款码" />
+  <img src="assets/donate/alipay.jpg" width="260" alt="支付宝收款码" />
+</div>
+
 ## 上游与许可
 
 本项目基于 [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32)（MIT License）二次开发，
