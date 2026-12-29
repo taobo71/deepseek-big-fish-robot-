@@ -64,7 +64,10 @@ python -m esptool --port COM7 --baud 921600 write-flash 0x20000 build/xiaozhi.bi
 
 ## 支持作者
 
-如果这个项目帮到了你，欢迎请作者喝杯咖啡 ☕（自愿打赏，扫码即可）：
+如果这个项目帮到了你，欢迎请作者喝杯咖啡 ☕（自愿赞助）：
+
+- 爱发电主页：[https://afdian.com/a/taobo71](https://afdian.com/a/taobo71)
+- 或扫码直接打赏（微信 / 支付宝）：
 
 <div align="center">
   <img src="assets/donate/wechat.jpg" width="260" alt="微信支付收款码" />
